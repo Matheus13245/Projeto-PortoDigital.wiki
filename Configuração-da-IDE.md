@@ -32,3 +32,24 @@ O arquivo é um pouco grande então pode demorar um pouco
 Da mesma forma que o Node.js, no Android Studio é só seguir até a instalação do arquivo no computador
 
 A instalação também pode demorar um pouco
+
+
+
+### Instalando o JDK
+
+O proximo passo vai ser instalar o JDK
+
+https://www.oracle.com/br/java/technologies/downloads/
+
+A versão que estou usando do JDK é a 21.0.9 
+
+Tentei usar a versão mais recente mas está dando erro então recomendo usar o JDK 21
+
+<img width="1370" height="522" alt="image" src="https://github.com/user-attachments/assets/3de9a1b2-d5bc-421d-a536-bd12e4a4fae9" />
+
+Aqui da mesma forma que os outros é só seguir, única coisa necessária é memorizar o caminho de instalação
+
+<img width="475" height="61" alt="image" src="https://github.com/user-attachments/assets/e851755b-3bef-4787-a475-ec854744a9b1" />
+
+
+<img width="494" height="374" alt="image" src="https://github.com/user-attachments/assets/74e54167-8f60-48d2-8f34-0d4b91b72fc0" />
