@@ -63,3 +63,23 @@ Vá em Sistema -> Configurações avançadas do sistema
 
 <img width="861" height="183" alt="image" src="https://github.com/user-attachments/assets/3dc589a7-d4ea-4da4-847d-6aa6f9ad34ed" />
 
+O próximo passo vai ser ir em Variáveis de Ambiente
+
+<img width="403" height="466" alt="image" src="https://github.com/user-attachments/assets/9c805458-0d89-45ec-88cd-6459da76c6ac" />
+
+Aqui dentro vamos criar 3 novas variáveis
+
+<img width="615" height="575" alt="image" src="https://github.com/user-attachments/assets/06a28889-b968-4c38-a2c2-594cccd88b4a" />
+
+## Primeira Variável
+
+<img width="651" height="164" alt="image" src="https://github.com/user-attachments/assets/d75beb4f-e1fb-42d2-a30a-0da2cb43cac5" />
+
+Digite o nome da variável exatamente assim
+
+JAVA_HOME
+
+Em valor da variável bote o caminho da pasta do JDK
+
+No meu o caminho é o seguinte: C:\Program Files\Java\jdk-21
+
