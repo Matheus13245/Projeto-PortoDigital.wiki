@@ -1,3 +1,17 @@
+# O que vamos usar;
+
+Node.js
+
+Visual Studio Code
+
+Android Studio
+
+Configurar as Váriaveis de Ambiente
+
+Emulador ( Opcional )
+
+
+
 # Instalando o Node.js
 
 O Primeiro passo para configurar o ambiente de desenvolvimento é instalar o Node.js no link a seguir;
@@ -122,3 +136,17 @@ JAVA_HOME
 Em Valor da variável coloque
 
 %JAVA_HOME%/bin
+
+# Emulador Android Studio
+
+Para testar o projeto temos 2 caminhos
+
+Usar um telefone conectado por USB no computador (Vi que tem como fazer por wi-fi mas não sei como)
+
+Criar um Emulador no Android Studio
+
+OBS. O Emulador no Android Studio é **Bem Pesado** então se sua máquina não for tão boa recomendo usar o telefone
+
+## Criando o Emulador
+
+Com o Android Studio
