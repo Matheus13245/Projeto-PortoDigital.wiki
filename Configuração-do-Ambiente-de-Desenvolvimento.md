@@ -158,3 +158,19 @@ Vá em Virtual Device Manager
 Talvez por padrão já tenha um emulador pre-criado ( não sei se ele funciona tudo certo mas caso funcione sem estresse)
 
 Caso não tenha nenhum emulador clique em `Create virtual device...`
+
+Selecione um dispositivo 
+
+(não sei as limitações em relação a qual selecionar ou não mas pelo que vi não pode ser tão antigo)
+
+<img width="887" height="682" alt="image" src="https://github.com/user-attachments/assets/8eb1aff4-b6c1-4e68-ad7b-a0cba217fddf" />
+
+Na próxima tela apenas aperte em finish
+
+<img width="884" height="646" alt="image" src="https://github.com/user-attachments/assets/68464d3f-594d-411c-aa4b-557f15636c80" />
+
+Com o emulador criado execute ele pela primeira vez
+
+<img width="777" height="141" alt="image" src="https://github.com/user-attachments/assets/4e5878bd-57f2-4ee7-a2ee-6c78735fd44f" />
+
+Depois de iniciar o emulador pela primeira vez já está pronto para usar
