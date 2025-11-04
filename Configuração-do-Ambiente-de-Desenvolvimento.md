@@ -192,11 +192,11 @@ Abra as configurações do seu telefone
 
 Vá na opção Sobre o dispositivo
 
-<img width="1080" height="228" alt="image" src="https://github.com/user-attachments/assets/b9f4e5cc-55b6-42f0-93a4-de0eb96859f6" />
+<img width="980" height="215" alt="image" src="https://github.com/user-attachments/assets/b9f4e5cc-55b6-42f0-93a4-de0eb96859f6" />
 
 Com a opção aberta fique clicando na opção Numero da versão
 
-<img width="1080" height="228" alt="image" src="https://github.com/user-attachments/assets/72d09e89-63f1-4046-9ac7-55dc86dcf2c3" />
+<img width="980" height="215" alt="image" src="https://github.com/user-attachments/assets/72d09e89-63f1-4046-9ac7-55dc86dcf2c3" />
 
 Após alguns cliques deve abrir um pop-up perguntando se deseja ativar as opções de desenvolvedor
 
