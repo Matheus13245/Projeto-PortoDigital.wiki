@@ -1,4 +1,4 @@
-# O que vamos usar;
+# O que vamos usar
 
 Node.js
 
@@ -8,7 +8,8 @@ Android Studio
 
 Configurar as Váriaveis de Ambiente
 
-Emulador ( Opcional )
+Emulador ou Telefone
+Para Testar a Aplicação
 
 
 
