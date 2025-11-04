@@ -11,7 +11,11 @@ Configurar as Váriaveis de Ambiente
 Emulador ou Telefone
 Para Testar a Aplicação
 
+Para rodar o código:
 
+`npx expo run`
+
+`android`
 
 # Instalando o Node.js
 
