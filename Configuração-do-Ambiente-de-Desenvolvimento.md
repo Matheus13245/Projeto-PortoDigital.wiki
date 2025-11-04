@@ -175,3 +175,53 @@ Com o emulador criado execute ele pela primeira vez
 <img width="777" height="141" alt="image" src="https://github.com/user-attachments/assets/4e5878bd-57f2-4ee7-a2ee-6c78735fd44f" />
 
 Depois de iniciar o emulador pela primeira vez já está pronto para usar
+
+#  Configurar o Telefone
+
+Caso não vá usar o emulador pelo Android Studio, Também da pra usar o Telefone para testar o aplicativo
+
+Para fazer isso tem alguns passos antes de rodar o código
+
+### No Telefone
+
+Abra as configurações do seu telefone
+
+Vá na opção Sobre o dispositivo
+
+<img width="1080" height="228" alt="image" src="https://github.com/user-attachments/assets/b9f4e5cc-55b6-42f0-93a4-de0eb96859f6" />
+
+Com a opção aberta fique clicando na opção Numero da versão
+
+<img width="1080" height="228" alt="image" src="https://github.com/user-attachments/assets/72d09e89-63f1-4046-9ac7-55dc86dcf2c3" />
+
+Após alguns cliques deve abrir um pop-up perguntando se deseja ativar as opções de desenvolvedor
+
+Diga que Sim
+
+Após ativar as opções de desenvolvedor, Retorne até a pagina inicial de configurações e abra as Opções de desenvolvedor
+
+No meu telefone está dentro da opção de Sistema
+
+<img width="369" height="800" alt="image" src="https://github.com/user-attachments/assets/2e9152bc-0f34-4752-a699-be29f6b6c629" />
+
+Dentro das opções de desenvolvedor procure pela opção "Depuração USB"
+
+O nome da opção pode estar um pouco diferente dependendo do Telefone
+
+Ative a opção
+
+Em seguida, conecte o Telefone no Computador com um cabo USB,
+
+O computador precisa reconhecer o telefone, não apenas carregar
+
+(Pra mim tive esse problema, caso aconteça com alguém)
+
+Depois disso é só rodar o código normalmente
+
+`npx expo run`
+
+`android`
+
+
+
+
