@@ -149,4 +149,12 @@ OBS. O Emulador no Android Studio é **Bem Pesado** então se sua máquina não 
 
 ## Criando o Emulador
 
-Com o Android Studio
+Com o Android Studio aberto clique em More Actions
+
+<img width="673" height="546" alt="image" src="https://github.com/user-attachments/assets/02306a6c-2f82-4665-903d-2d94c1120972" />
+
+Vá em Virtual Device Manager
+
+Talvez por padrão já tenha um emulador pre-criado ( não sei se ele funciona tudo certo mas caso funcione sem estresse)
+
+Caso não tenha nenhum emulador clique em `Create virtual device...`
