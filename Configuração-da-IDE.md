@@ -55,7 +55,7 @@ Aqui da mesma forma que os outros é só seguir, única coisa necessária é mem
 <img width="494" height="374" alt="image" src="https://github.com/user-attachments/assets/74e54167-8f60-48d2-8f34-0d4b91b72fc0" />
 
 
-###  Criar as Variáveis de Ambiente
+#  Criar as Variáveis de Ambiente
 
 Esse próximo passo pode alterar de acordo com o sistema operacional, mas não deve fazer tanta diferença.
 
@@ -71,7 +71,7 @@ Aqui dentro vamos criar 3 novas variáveis
 
 <img width="615" height="575" alt="image" src="https://github.com/user-attachments/assets/06a28889-b968-4c38-a2c2-594cccd88b4a" />
 
-## Primeira Variável
+###  Primeira Variável
 
 <img width="651" height="164" alt="image" src="https://github.com/user-attachments/assets/d75beb4f-e1fb-42d2-a30a-0da2cb43cac5" />
 
