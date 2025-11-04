@@ -4,4 +4,4 @@ O Primeiro passo para configurar o ambiente de desenvolvimento é instalar o Nod
 
 https://nodejs.org/pt/download
 
-<img width="232" height="128" alt="image" src="https://github.com/user-attachments/assets/0696517b-2d99-4f81-8dd8-113eda8f8946" />
+<img width="233" height="138" alt="image" src="https://github.com/user-attachments/assets/7ff13155-0a8b-4116-8473-0148ac723f82" />
