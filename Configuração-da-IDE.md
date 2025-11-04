@@ -10,7 +10,9 @@ Essa parte é só seguir e instalar o Noje.js na máquina
 
 Na tela “Tools for Native Modules”, deixe a opção **desmarcada**.
 
-Essa instalação adicional é necessária apenas se você for usar módulos que precisam compilar código nativo em C/C++.
+<img width="493" height="383" alt="image" src="https://github.com/user-attachments/assets/c8423144-ec99-452e-9471-8fe3d54a6b0b" />
 
-Caso encontre erros do tipo `node-gyp`, você pode instalar os pacotes manualmente depois
+A gente provavelmente não vai usar esses módulos
+
+Caso a gente precise ou ocorra algum erro do tipo `node-gyp` da pra instalar manualmente depois
 
