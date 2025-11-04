@@ -17,7 +17,7 @@ A gente provavelmente não vai usar esses módulos
 Caso a gente precise ou ocorra algum erro do tipo `node-gyp` da pra instalar manualmente depois
 
 
-### Instalando o Android Studio
+# Instalando o Android Studio
 
 Pro próximo passo vamos instalar o Android Studio
 
