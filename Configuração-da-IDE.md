@@ -18,3 +18,17 @@ Caso a gente precise ou ocorra algum erro do tipo `node-gyp` da pra instalar man
 
 
 ### Instalando o Android Studio
+
+Pro próximo passo vamos instalar o Android Studio
+
+Mesmo não utilizando o emulador do Android Studio ele é necessário pois ele que vai instalar o SDK
+
+https://developer.android.com/studio?hl=pt-br
+
+O arquivo é um pouco grande então pode demorar um pouco
+
+<img width="497" height="384" alt="image" src="https://github.com/user-attachments/assets/da3a8a18-b1b7-414a-aff2-7440735c5675" />
+
+Da mesma forma que o Node.js, no Android Studio é só seguir até a instalação do arquivo no computador
+
+A instalação também pode demorar um pouco
