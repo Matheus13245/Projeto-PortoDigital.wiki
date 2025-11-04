@@ -104,3 +104,21 @@ WIN + R
 AppData -> Local -> Android -> Sdk
 
 Copie o caminho e adicione no valor da variável
+
+## Terceira Variável
+
+A próxima variável vai ser em Variáveis de sistema, na parte de baixo
+
+<img width="614" height="580" alt="image" src="https://github.com/user-attachments/assets/1ae55dde-7d81-4f3c-92ee-5ac13f4170ae" />
+
+Essa é mais fácil
+
+<img width="657" height="158" alt="image" src="https://github.com/user-attachments/assets/a44ccc3c-9f05-4e24-8bfa-7246502d4183" />
+
+Em Nome da variável coloque
+
+JAVA_HOME
+
+Em Valor da variável coloque
+
+%JAVA_HOME%/bin
