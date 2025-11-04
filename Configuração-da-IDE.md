@@ -53,3 +53,13 @@ Aqui da mesma forma que os outros é só seguir, única coisa necessária é mem
 
 
 <img width="494" height="374" alt="image" src="https://github.com/user-attachments/assets/74e54167-8f60-48d2-8f34-0d4b91b72fc0" />
+
+
+### Criar as Variáveis de Ambiente
+
+Esse próximo passo pode alterar de acordo com o sistema operacional, mas não deve fazer tanta diferença.
+
+Vá em Sistema -> Configurações avançadas do sistema
+
+<img width="861" height="183" alt="image" src="https://github.com/user-attachments/assets/3dc589a7-d4ea-4da4-847d-6aa6f9ad34ed" />
+
