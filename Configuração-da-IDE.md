@@ -71,7 +71,7 @@ Aqui dentro vamos criar 3 novas variáveis
 
 <img width="615" height="575" alt="image" src="https://github.com/user-attachments/assets/06a28889-b968-4c38-a2c2-594cccd88b4a" />
 
-###  Primeira Variável
+##  Primeira Variável
 
 <img width="651" height="164" alt="image" src="https://github.com/user-attachments/assets/d75beb4f-e1fb-42d2-a30a-0da2cb43cac5" />
 
@@ -83,3 +83,24 @@ Em valor da variável bote o caminho da pasta do JDK
 
 No meu o caminho é o seguinte: C:\Program Files\Java\jdk-21
 
+##  Segunda Variável
+
+<img width="649" height="162" alt="image" src="https://github.com/user-attachments/assets/1e563cf5-1908-494f-b79d-c5c38fda92fc" />
+
+Da mesma forma que o primeiro digite o nome exatamente igual
+
+ANDROID_HOME
+
+No Valor da variável coloque o caminho para o SDK que o Android Studio vai instalar automaticamente 
+
+O caminho desse segundo é um pouco mais complicado
+
+O meu é o seguinte: C:\Users\M\AppData\Local\Android\Sdk
+
+WIN + R
+
+<img width="393" height="207" alt="image" src="https://github.com/user-attachments/assets/b82fbcea-ab4f-4b78-a762-ba102a073290" />
+
+AppData -> Local -> Android -> Sdk
+
+Copie o caminho e adicione no valor da variável
