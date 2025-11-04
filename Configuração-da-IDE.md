@@ -1,6 +1,6 @@
 ### Instalando o Node.js
 
-O Primeiro passo para configurar o ambiente de desenvolvimento é instalar o Node.js
+O Primeiro passo para configurar o ambiente de desenvolvimento é instalar o Node.js no link a seguir;
 
 https://nodejs.org/pt/download
 
