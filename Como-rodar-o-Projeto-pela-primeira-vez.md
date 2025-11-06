@@ -6,9 +6,9 @@ Em "Code" tem o link para clonar, download do zip e abrir o projeto com GitHub D
 
 Quando clonar o projeto pela primeira vez, vai vir faltando algumas dependências que o .gitignore apaga
 
-<img width="191" height="347" alt="image" src="https://github.com/user-attachments/assets/7f6d25bf-bd50-4fc7-990e-1742249109cf" />
-
 A pasta do projeto deve vir assim
+
+<img width="191" height="347" alt="image" src="https://github.com/user-attachments/assets/7f6d25bf-bd50-4fc7-990e-1742249109cf" />
 
 Em seguida abra um terminal
 
@@ -39,6 +39,18 @@ esse comando vai primeiramente vai criar a build, que seria como se fosse o apli
 e nas vezes seguintes só vai ser iniciado a build
 
 Abrindo direto pelo telefone não funciona é preciso rodar o comando toda vez que for abrir o projeto
+
+mas não precisa rodar abrir novamente, se você só salvar as alterações no visual studio o aplicativo altera as modificações na hora
+
+sem precisar abrir e fechar o aplicativo a cada modificação
+
+**Vou deixar todos os comandos utilizados aqui**
+
+npm install expo
+
+npx expo run
+
+crtl + s (Salva as alterações do projeto)
 
 
 
