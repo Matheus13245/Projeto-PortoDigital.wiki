@@ -1,6 +1,6 @@
 Primeiramente, escolha uma forma de baixar os arquivos do projeto
 
-Em <Code> tem o link para clonar, download do zip e abrir o projeto com GitHub Desktop
+Em "<Code>" tem o link para clonar, download do zip e abrir o projeto com GitHub Desktop
 
 <img width="402" height="308" alt="image" src="https://github.com/user-attachments/assets/9da2507b-f774-41a4-adf6-f83899eb7742" />
 
